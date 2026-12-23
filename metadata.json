@@ -1,0 +1,6 @@
+{
+  "name": "CodeFlow AI Studio",
+  "description": "Professional AI-powered coding assistant, multi-file workspace, refactoring engine, and code generator powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
